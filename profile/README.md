@@ -2,7 +2,7 @@
 
 Redefine luxury home services in SoCal.
 
-🌐 [www.pladomgroup.com](https://www.pladomgroup.com)
+🌐 [pladom.group](https://pladom.group)
 
 📱 [pladom.app](https://pladom.app)
 
